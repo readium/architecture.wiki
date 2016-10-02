@@ -1,0 +1,15 @@
+## Documents
+We'll use Google Docs for drafting documents. These will be stored in the ReadiumDocs/Readium-2 GDrive folder (https://drive.google.com/drive/folders/0B2z75CbyjMKTM0J5VmZoblc3MnM?usp=sharing).
+
+After a document has been finalized, it will be copied in a Github Page (using a gh-pages branch).
+
+## Communication
+Daily communication will be handled via a "readium-2" channel on the Readium Slack. This channel will be public. 
+
+We'll have a call each Wednesday, from 15:30 UTC, for 1.30 hour max. 
+
+We'll plan an F2F meeting in November, to assert which issues are finalized and can be closed, brainstorm or open/difficult issues. If one meeting (either in Europe or in the US) is complex and expensive to setup, we could decide to setup 2 parallel meetings on each side of the Atlantic, and use some common time (15:00 to 18:00 UTC) to have a common brainstorm.
+
+
+
+
