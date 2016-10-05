@@ -7,7 +7,7 @@ After a document has been finalized, it will be copied in a Github Page (using a
 
 ## Communication
 ### Slack
-Daily communication will be handled via a "readium-2" channel on the Readium Slack. This channel will be public. 
+Daily communication will be handled via a "readium-2" channel on the Readium Slack (https://readium.slack.com). This channel will be public. 
 
 ### Calls
 We'll have a call each Wednesday, from 15:30 UTC, for 1.30 hour max. 
