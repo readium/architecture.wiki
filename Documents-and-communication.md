@@ -5,6 +5,9 @@ We'll use Google Docs for drafting documents. These will be stored in the Readiu
 ### Github pages
 After a document has been finalized, it will be copied in a Github Page (using a gh-pages branch).
 
+### Waffle view on Github
+https://waffle.io/readium/readium-2
+
 ## Communication
 ### Slack
 Daily communication will be handled via a "readium-2" channel on the Readium Slack (https://readium.slack.com). This channel will be public. 
