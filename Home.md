@@ -13,7 +13,7 @@ This plan was change late-2016, and we chose another path:
 - implement a prototype in Golang, then in Swift, refine the architecture and API using these prototypes;
 - then focus on the rendering part, defining its architecture and implementing it in different languages for different environments.  
 
-### Github pages
+## Github pages
 After a document has been finalized, it will be copied in a Github Page (using a gh-pages branch).
 
 ## Communication
