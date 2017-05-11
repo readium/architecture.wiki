@@ -1,6 +1,6 @@
 Welcome to the readium-2 wiki!
 
-#Work plan for the Readium-2 project
+# Work plan for the Readium-2 project
 
 Initially, the WG was targeting a project in three main phases:
 
